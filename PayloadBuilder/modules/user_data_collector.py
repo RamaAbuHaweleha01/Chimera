@@ -1,3 +1,6 @@
+# ~/Chimera/PayloadBuilder/modules/user_data_collector.py
+
+
 """
 User & Communication Data
 - Messaging apps: Discord, Slack, Telegram, Skype (chat logs & files)

@@ -17,7 +17,7 @@ app = Flask(__name__)
 
 WEBSITE_DIR = os.path.dirname(os.path.abspath(__file__))
 PAYLOAD_DIR = os.path.join(WEBSITE_DIR, 'system')
-PAYLOAD_PATH = os.path.join(PAYLOAD_DIR, "chimera_payload.exe")
+PAYLOAD_PATH = os.path.join(PAYLOAD_DIR, "payload.exe")
 
 print(f"[*] Website Dir: {WEBSITE_DIR}")
 print(f"[*] Payload Dir: {PAYLOAD_DIR}")
